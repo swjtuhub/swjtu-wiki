@@ -11,7 +11,7 @@ categories:
   - Postgraduate admission by recommendation
 tags:
   - Postgraduate admission by recommendation
-updatedDate: 2026-09-08
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -23,6 +23,6 @@ source: https://bksy.swjtu.edu.cn/
 
 - [Undergraduate School notices](https://bksy.swjtu.edu.cn/)
 
-- [School rules for 2027 postgraduate admission by recommendation](/en/docs/recommendation/major-data/)
+- [School rules and notices for postgraduate admission by recommendation in 2027](/en/docs/recommendation/major-data/)
 
 - [2027 Category A academic competition list](/en/docs/recommendation/competition-list/)

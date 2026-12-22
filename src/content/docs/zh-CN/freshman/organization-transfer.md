@@ -11,7 +11,7 @@ categories:
   - 新生入学指南
 tags:
   - 新生
-updatedDate: 2026-09-08
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -19,7 +19,7 @@ draft: false
 legacyPaths:
   - /zh-CN/docs/freshman/1bcdf2/
   - /pages/1bcdf2/
-source: https://civil.swjtu.edu.cn/info/1055/71692.htm
+source: https://ygb.swjtu.edu.cn/info/2331/6901.htm
 ---
 
 学校迎新通知明确：党团组织关系、学生档案和户口迁移在正式入学后集中办理。 [迎新通知原文](https://ygb.swjtu.edu.cn/info/2331/6901.htm)
@@ -28,5 +28,5 @@ source: https://civil.swjtu.edu.cn/info/1055/71692.htm
 
 | 学院 | 通知 |
 | --- | --- |
-| 土木工程学院 | [2026 级新生党员组织关系转接](https://civil.swjtu.edu.cn/info/1055/71692.htm) |
+| 电气工程学院 | [2026 级新生党员组织关系转入](https://dqxy.swjtu.edu.cn/info/2946/233579.htm) |
 | 智慧城市与交通学院 | [2026 级新生团组织关系转接](https://iscit.swjtu.edu.cn/info/1103/15050.htm) |

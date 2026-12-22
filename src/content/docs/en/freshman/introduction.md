@@ -11,7 +11,7 @@ categories:
   - New students
 tags:
   - New students
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -42,7 +42,7 @@ On-campus registration for the 2026 intake: **11–12 September, 08:00–22:00**
 | Eastern (International) | Badminton hall, Sports Hall E |
 | Emei | Covered sports ground |
 
-During new-student reception, Xipu uses the west gate and Jiuli uses the south or west gate. Both campuses provide free internal shuttle buses. [Original welcome notice](https://ygb.swjtu.edu.cn/info/2331/6901.htm)
+During new-student reception, Xipu uses the west gate and Jiuli uses the south or west gate. Both campuses provide free internal shuttle buses.
 
 The 2026 undergraduate intake of the School of Smart City and Transportation and the SWJTU–Leeds Joint School reports to the Eastern (International) Campus. [Chengdu Fabu campus report](https://m.thepaper.cn/newsDetail_forward_33586724)
 
@@ -50,7 +50,7 @@ The 2026 undergraduate intake of the School of Smart City and Transportation and
 
 [Welcome portal](https://freshman.swjtu.edu.cn/)
 
-WeChat account access: “西南交通大学学生工作部” for undergraduates; “西南交通大学研工部” for postgraduates. [Original welcome notice](https://ygb.swjtu.edu.cn/info/2331/6901.htm)
+WeChat account access: “西南交通大学学生工作部” for undergraduates; “西南交通大学研工部” for postgraduates.
 
 [Getting to campus](/en/docs/freshman/transportation/) · [Residences](/en/docs/freshman/dormitories/) · [Party and Youth League affiliation transfers](/en/docs/freshman/organization-transfer/) · [Parcels](/en/docs/campus-services/postal-and-delivery/)
 
@@ -60,14 +60,12 @@ WeChat account access: “西南交通大学学生工作部” for undergraduate
 | --- | --- |
 | Sign in, connect to campus internet or access resources off campus | [Network and SWJTU ID](/en/docs/campus-services/network/) |
 | Use a campus card or connect WeCom | [Campus card and WeCom](/en/docs/campus-services/campus-card/) |
-| Attend your school's library orientation | [Library orientation](/en/docs/campus-services/library/) |
-| Plan exercise | [September sports venue changes](/en/docs/campus-life/sports-venues/) |
+| Reserve a seat or attend orientation | [Library guide](/en/docs/campus-services/library/) |
+| Reserve a court or check pool hours | [Sports venues](/en/docs/campus-life/sports-venues/) |
 | Explore university history | [University History Museum](/en/docs/campus-life/history-museum/) |
 | Register email or find licensed software | [Email](/en/docs/campus-services/email/) · [Software](/en/docs/campus-services/software/) |
 | Buy dormitory electricity or request a repair | [Student residences](/en/docs/freshman/dormitories/) |
 | Seek medical care, emergency help or student insurance | [Campus health and student insurance](/en/docs/campus-services/medical-care/) |
 | Use the green channel or apply for emergency aid | [Student aid and the green channel](/en/docs/campus-services/student-aid/) |
 | Find certificate, security or counselling services | [Service directory](/en/docs/campus-services/service-directory/) |
-| Find Eastern Campus inter-campus shuttle notices | [Shuttle notices](/en/docs/campus-life/shuttle-bus/) |
-
-Registration, welcome shuttles and this schedule apply to the **2026 intake**. Reception hours follow the [welcome notice](https://ygb.swjtu.edu.cn/info/2331/6901.htm) published on 2026-07-17 and do not describe ordinary campus entry or other cohorts. Also follow your school's procedures and meeting arrangements.
+| Travel between Jiuli, Xipu and Eastern Campus | [Shuttle timetable and tickets](/en/docs/campus-life/shuttle-bus/) |

@@ -11,7 +11,7 @@ categories:
   - キャンパス生活
 tags:
   - キャンパス間シャトルバス
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -67,8 +67,6 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ## 東部（国際）キャンパス間バス
 
-以下は、[2026 年 9 月 3 日に公開された公式通知](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ)に基づく情報です。
-
 ### 時刻表
 
 | 方向 | 運行日 | 発車予定 | 到着予定 |
@@ -88,12 +86,12 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ### 乗車券と乗車方法
 
-- 事前購入：公式 WeChat の QR コードから東部（国際）キャンパスサービス・ポータルに入り、「校车出行」モジュールで座席を予約します。片道 **1 人 6 元**です。
+- [灵栖东部](https://dbxq.swjtu.edu.cn/)にログインし、実名認証後に「校车出行」で座席を予約します。片道 **1 人 6 元**です。
 - 払い戻し：予約券は指定日・指定便のみ有効です。その便の発車後は払い戻しできません。
 - 当日購入：空席がある場合に限り、乗車場所で WeChat Pay または Alipay の QR 決済が可能です。現金は利用できません。
 - 乗車時：早めに停留所へ行き、その便の乗車券 QR コードを提示し、予約した座席に着席してください。
 
-予約用 QR コードはこの公式通知から取得してください。
+[WeChat 予約用 QR コード](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ) · [東部キャンパスの運行案内](https://ic.swjtu.edu.cn/info/1091/3611.htm)
 
 ### 安全上の注意
 

@@ -1,6 +1,6 @@
 ---
 title: 教务办事与成绩证明
-description: 本科生教务事项、研究生成绩证明与培养材料的官方查找入口。
+description: 2026—2027 学年第一学期期末考试安排、本科生缓考申请、在读证明和成绩单办理。
 locale: zh-CN
 slug: evaluation/academic-services
 translationKey: academic-services-guide
@@ -9,13 +9,31 @@ order: 25
 icon: description
 categories: [课程与学业]
 tags: [教务, 成绩单, 在读证明]
-updatedDate: 2026-09-12
-source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
+updatedDate: 2026-12-22
+source: https://bksy.swjtu.edu.cn/info/1161/96221.htm
 ---
+
+## 2026—2027 学年第一学期期末考试
+
+| 考试 | 日期 | 安排 |
+| --- | --- | --- |
+| [本科生统排考试](https://bksy.swjtu.edu.cn/info/1161/96221.htm) | 2027-01-04 – 2027-01-14 | 非考试周考试由任课教师安排 |
+| [研究生期末考试](https://gsnews.swjtu.edu.cn/info/1637/35674.htm) | 2027-01-04 – 2027-01-15 | 第 2 周开课且在 16 个教学周内完成全部学时的课程可在第 17 周随堂考核，元旦当天不排考 |
+| [形势与政策](https://zzxy.swjtu.edu.cn/info/1067/24961.htm) | 2026-12-21 09:00 – 2026-12-25 21:00 | 智慧树线上考试，限时 90 分钟，逾期未完成不安排补考 |
+| [军事理论](https://bwc.swjtu.edu.cn/info/1013/9096.htm) | 2026-12-31 14:00–18:20 | 按教学班分场，提前 15 分钟到场。须带身份证和学生证，一卡通无效 |
+
+## [本科生缓考申请](https://bksy.swjtu.edu.cn/info/1161/96261.htm)
+
+须在课程开考前办理，考后不予补办。登录[扬华学堂](https://yhxt.swjtu.edu.cn/)，进入“考试相关” → “期末缓考申请” → “添加缓考申请”。
+
+1. 勾选课程，填写原因和详情，上传证明材料。提交后打印申请表一式两份，附纸质证明。
+2. 依次请任课教师、辅导员、学生工作组组长和学院教学负责人签署意见，完成线上审批。
+3. 交本科生院排课与考试办公室审核，通过后交学院教务办公室备案。
+4. 在扬华学堂查看审批结果。获批后仍须报名补考，缓考与补考同时进行。
 
 ## 本科生：按事项找办事指南
 
-[教学服务网上办事平台](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index)的“学生”栏目列有下列事项。先打开对应指南确认对象、材料与申请时间，再进入申请系统。
+[教学服务网上办事平台](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index) · [本科生院通知](https://bksy.swjtu.edu.cn/)
 
 | 需求 | 在平台中查找 |
 | --- | --- |
@@ -24,8 +42,6 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 | 课程安排发生冲突或需要处理考试事项 | 冲突选课、缓考申请、补考报名 |
 | 证件遗失 | 学生证补办、火车票优惠卡补办 |
 | 查询学习要求与课表 | 信息查询中的培养方案、课程大纲、本学期课程安排、期末考试安排 |
-
-毕业生／校友另有独立栏目，不应默认与在校生使用同一办理流程。页面列出业务入口也不代表该业务全年开放；选课和考试仍须核对[本科生院当期通知](https://bksy.swjtu.edu.cn/)及学院要求。
 
 ### 本科生在读证明
 
@@ -40,9 +56,7 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 
 ## 研究生：成绩证明与培养材料
 
-研究生院提供[在读证明、中英文成绩单的可信电子证明操作指南](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)。页面发布于 2023-04-06，当前附件名标注 **2024-11-22 更新**，应从页面获取该附件，不使用更早的流程截图。
-
-[研究生院“下载中心 → 培养工作”](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)还提供研究生管理信息系统指南及硕博培养环节材料。部分条目的列表日期较早，但附件或标题另有更新日期，下载时应同时检查。
-
+- [在读证明、中英文成绩单电子证明办理指南](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)
+- [研究生管理信息系统指南与培养环节表格](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)
 
 [选课信息](/zh-CN/docs/evaluation/course-grades/) · [常用办事入口](/zh-CN/docs/campus-services/service-directory/)

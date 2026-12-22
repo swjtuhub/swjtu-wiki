@@ -9,7 +9,7 @@ order: 25
 icon: wifi
 categories: ["校園服務"]
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://inc.swjtu.edu.cn/wlfw/xywzh.htm
 ---
 
@@ -30,12 +30,12 @@ source: https://inc.swjtu.edu.cn/wlfw/xywzh.htm
 
 依[校園網帳號指南](https://inc.swjtu.edu.cn/wlfw/xywzh.htm)，新使用者先在[自助服務系統](http://service.swjtu.edu.cn/)預註冊，再攜學生證或校園卡及身分證到窗口正式開通。帳號名稱不要自行加上 `@cer` 或 `@wt`。帳號儲值也可在自助系統辦理。
 
-> [!NOTE] 方案年份
-> 業者頁面的資費表標註為「2025 年秋季」。辦理業務時請核對目前方案、合約期限與退訂條件，不要直接採用舊表或社群廣告價格。
+## 校外登入 VPN
+
+[VPN 雙因素驗證](https://inc.swjtu.edu.cn/info/1022/3139.htm)需要交大 ID 密碼及簡訊驗證碼。首次綁定或更換手機號碼時，登入[一网通办](https://one.swjtu.edu.cn/)，點選右上角「账号管理」修改綁定。
 
 ## 問題諮詢
 
 信網處電話：[028-87600223](tel:02887600223)、[028-66366561](tel:02866366561)。地點為九里信網處一樓大廳、犀浦圖書館一樓信網處櫃檯、峨眉中學樓一樓信網處服務櫃檯。[地點與電話來源](https://inc.swjtu.edu.cn/wlfw/xywzh.htm)
-
 
 [校園卡與 WeCom](/zh-TW/docs/campus-services/campus-card/) · [圖書館指南](/zh-TW/docs/campus-services/library/)

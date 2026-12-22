@@ -1,5 +1,5 @@
 ---
-title: 2027 年卒業予定者向け学院別大学院推薦入学規則
+title: "2027 年卒業予定者の大学院推薦入学に関する学院別の規程・お知らせ"
 description: "学院別に、推薦順位算定に用いる科目、実施規則、加点規則を案内します。"
 locale: ja
 slug: recommendation/major-data
@@ -11,7 +11,7 @@ categories:
   - 大学院推薦入学
 tags:
   - 大学院推薦入学
-updatedDate: 2026-09-13
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -25,23 +25,23 @@ source: https://www.swjtu.edu.cn/jgsz/jxkydw.htm
 
 | 学院 | 2027 年卒業予定者向け資料 |
 | --- | --- |
-| 土木工学学院 | [順位算定科目](https://civil.swjtu.edu.cn/info/1055/72602.htm) · [加点細則](https://civil.swjtu.edu.cn/info/1055/72832.htm) · [順位算定用成績の計算](https://civil.swjtu.edu.cn/info/1055/73282.htm) |
+| 土木工学学院 | [推薦入学関連のお知らせ](https://civil.swjtu.edu.cn/info/1055/72822.htm) · [加点細則](https://civil.swjtu.edu.cn/info/1055/72832.htm) · [順位算定用成績の計算](https://civil.swjtu.edu.cn/info/1055/73282.htm) |
 | 機械工学学院 | [順位算定科目と加点細則](https://sme.swjtu.edu.cn/info/1101/65271.htm) |
-| 電気工学学院 | [順位算定科目と実施細則](https://dqxy.swjtu.edu.cn/info/2956/234289.htm) |
+| 電気工学学院 | [対象科目と加点細則](https://dqxy.swjtu.edu.cn/info/2956/234289.htm) |
 | コンピュータ・人工知能学院 | [順位算定科目と実施細則](https://scai.swjtu.edu.cn/web/page-newsDetail.html?nid=98d023b6-3848-4f42-8d3c-d92e640b043f) |
 | 経済経営学院 | [実施細則・加点細則・順位算定科目](https://glxy.swjtu.edu.cn/info/1336/59475.htm) |
 | 外国語学院 | [実施細則と順位算定科目](https://sfl.swjtu.edu.cn/info/1272/38325.htm) |
 | 交通運輸・物流学院 | [実施細則と順位算定科目](https://ctt.swjtu.edu.cn/info/4411/228262.htm) |
-| 材料科学工学学院 | [順位算定用成績と科目の確認](https://clxy.swjtu.edu.cn/info/1111/31686.htm) · [加点補足規定](https://clxy.swjtu.edu.cn/info/1111/31426.htm) |
+| 材料科学工学学院 | [専攻別の推薦枠配分](https://clxy.swjtu.edu.cn/info/1111/31846.htm) |
 | 地球科学工学学院 | [実施細則と順位算定科目](https://gsee.swjtu.edu.cn/info/1023/33353.htm) |
 | 環境科学工学学院 | [実施細則](https://ese.swjtu.edu.cn/info/1931/21671.htm) |
 | 建築学院 | [実施細則](https://jzxy.swjtu.edu.cn/info/1030/24691.htm) |
 | デザイン芸術学院 | [実施細則と順位算定科目](https://design.swjtu.edu.cn/info/1038/14689.htm) |
 | 物理科学技術学院 | [2027 年卒業予定者向け推薦資料](https://phys.swjtu.edu.cn/rcpy/bkspy/bkstz/wlkxyjsxy2027jtmgzzt.htm) |
 | 人文学院 | [実施細則と順位算定科目](https://rwxy.swjtu.edu.cn/info/1145/28564.htm) |
-| 公共管理学院 | [実施細則](https://gg.swjtu.edu.cn/info/1067/23415.htm) · [順位算定科目](https://gg.swjtu.edu.cn/info/1067/31265.htm) |
-| 医学院 | [順位算定科目](https://cm.swjtu.edu.cn/info/1049/31091.htm) · [加点補足規定](https://cm.swjtu.edu.cn/info/1049/31111.htm) |
-| 生命科学工学学院 | [実施細則と順位算定科目](https://bioeng.swjtu.edu.cn/info/1019/20846.htm) |
+| 公共管理学院 | [実施細則（2025 年版）](https://gg.swjtu.edu.cn/info/1067/23415.htm) · [順位算定科目](https://gg.swjtu.edu.cn/info/1067/31265.htm) |
+| 医学院 | [生体医工学専攻の資格判定・順位算定科目](https://cm.swjtu.edu.cn/info/1049/31091.htm) · [加点補足規定](https://cm.swjtu.edu.cn/info/1049/31111.htm) |
+| 生命科学工学学院 | [推薦申請書類](https://bioeng.swjtu.edu.cn/info/1019/21246.htm) |
 | 化学学院 | [順位算定用成績の計算と加点資料](https://chem.swjtu.edu.cn/info/1119/15689.htm) |
 | 力学・航空宇宙学院 | [順位算定科目](https://lixue.swjtu.edu.cn/info/1346/17323.htm) · [加点細則](https://lixue.swjtu.edu.cn/info/1346/17333.htm) |
 | 数学学院 | [実施細則と順位算定科目](https://maths.swjtu.edu.cn/info/1027/26644.htm) |

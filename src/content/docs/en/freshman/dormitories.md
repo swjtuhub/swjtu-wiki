@@ -11,14 +11,14 @@ categories:
   - New students
 tags:
   - New students
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
 draft: false
 legacyPaths:
   - /en/docs/freshman/11231a/
-source: https://m.thepaper.cn/newsDetail_forward_33586724
+source: https://hbb.swjtu.edu.cn/info/1018/82762.htm
 ---
 
 ## Residences
@@ -38,7 +38,7 @@ Building names: [university logistics notice](https://hbb.swjtu.edu.cn/info/1018
 1. Use the in-person electricity purchase point on the **first floor of Teaching Building 2**.
 2. Search WeChat for “**交大购电微服务**”, bind the residence room and top up.
 
-For a failed top-up, keep the payment record and contact the residence duty desk or logistics platform.
+After the [electricity system upgrade](https://hbb.swjtu.edu.cn/info/1018/82762.htm) at Xipu, automatic disconnection for unpaid balances is being restored in Tianyou Zhai buildings 1–22 and Hongzhe Zhai buildings 2, 3, 8 and 9. Top up promptly if your room has an outstanding balance.
 
 ## Facility repairs
 

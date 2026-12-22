@@ -11,7 +11,7 @@ categories:
   - Campus life
 tags:
   - Shuttle bus
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -67,8 +67,6 @@ A one-way trip between Jiuli and Xipu campuses costs **CNY 2**. The campus card 
 
 ## Eastern (International) Campus shuttles
 
-The details below come from the [official notice published on 3 September 2026](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ).
-
 ### Timetable
 
 | Direction | Service days | Scheduled departure | Scheduled arrival |
@@ -88,12 +86,12 @@ The details below come from the [official notice published on 3 September 2026](
 
 ### Tickets and boarding
 
-- Advance booking: scan the official WeChat QR code to sign in to the Eastern (International) Campus service portal, then reserve a seat in the “校车出行” (Shuttle Travel) module. A one-way ticket costs **CNY 6 per person**.
+- Sign in to [灵栖东部](https://dbxq.swjtu.edu.cn/), verify your identity and select “校车出行” to reserve a seat. A one-way ticket costs **CNY 6 per person**.
 - Refund limit: a reservation is valid only for that service on that date. No refund is available after the bus has departed.
 - On-site tickets: if seats remain, pay by scanning with WeChat Pay or Alipay. Cash is not accepted.
 - Boarding: arrive early, show the ticket QR code for that service, and sit in the reserved seat.
 
-Get the booking QR code from that official notice.
+[WeChat booking QR code](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ) · [Eastern Campus shuttle notice](https://ic.swjtu.edu.cn/info/1091/3611.htm)
 
 ### Safety
 

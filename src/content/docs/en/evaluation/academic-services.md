@@ -1,6 +1,6 @@
 ---
 title: "Academic services and certificates"
-description: "Undergraduate academic services, postgraduate certificates and degree-programme documents."
+description: "Semester 1 finals for 2026–2027, undergraduate exam deferrals, enrolment letters and transcripts."
 locale: en
 slug: evaluation/academic-services
 translationKey: academic-services-guide
@@ -9,13 +9,31 @@ order: 25
 icon: description
 categories: ["Academic services"]
 tags: []
-updatedDate: 2026-09-12
-source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
+updatedDate: 2026-12-22
+source: https://bksy.swjtu.edu.cn/info/1161/96221.htm
 ---
+
+## Final examinations for semester 1, 2026–2027
+
+| Exam | Dates | Details |
+| --- | --- | --- |
+| [Undergraduate exam period](https://bksy.swjtu.edu.cn/info/1161/96221.htm) | 2027-01-04 – 2027-01-14 | Instructors schedule exams held outside this period. |
+| [Postgraduate exams](https://gsnews.swjtu.edu.cn/info/1637/35674.htm) | 2027-01-04 – 2027-01-15 | Courses starting in week 2 and completing all teaching within 16 weeks may hold an in-class exam in week 17, except on 1 January. |
+| [Current Affairs and Policy (形势与政策)](https://zzxy.swjtu.edu.cn/info/1067/24961.htm) | 2026-12-21 09:00 – 2026-12-25 21:00 | 90 minutes online on 智慧树. No make-up exam if you miss the deadline. |
+| [Military Theory (军事理论)](https://bwc.swjtu.edu.cn/info/1013/9096.htm) | 2026-12-31 14:00–18:20 | Check your class slot and arrive 15 minutes early with both your national ID and student ID. Campus cards are not accepted. |
+
+## [Undergraduate exam deferrals](https://bksy.swjtu.edu.cn/info/1161/96261.htm)
+
+Apply before the exam starts. Retroactive applications are invalid. Sign in to [扬华学堂](https://yhxt.swjtu.edu.cn/) and select “考试相关” → “期末缓考申请” → “添加缓考申请”.
+
+1. Select the course, explain the reason and upload supporting documents. Submit and print two copies of the form. Attach paper copies of the evidence.
+2. Obtain signatures in order from your instructor, student adviser, student affairs team leader and school academic lead. Complete the online approval process.
+3. Submit the form to the Undergraduate School’s Timetabling and Examinations Office for review. File the approved form with your school’s academic office.
+4. Check the decision in 扬华学堂. Once approved, register for the make-up exam session, when deferred exams are held.
 
 ## Undergraduate services by task
 
-The “学生” section of the [Teaching Services Online Platform](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index) lists the services below. Open the relevant guide and check eligibility, documents and application dates before entering the application system.
+[Teaching Services Online Platform](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index) · [Undergraduate notices](https://bksy.swjtu.edu.cn/)
 
 | Need | Chinese service label |
 | --- | --- |
@@ -24,8 +42,6 @@ The “学生” section of the [Teaching Services Online Platform](https://jiao
 | Timetable clashes or examination arrangements | 冲突选课、缓考申请、补考报名 |
 | Lost student ID or train-discount card | 学生证补办、火车票优惠卡补办 |
 | Degree requirements, classes and exams | Under 信息查询: 培养方案、课程大纲、本学期课程安排、期末考试安排 |
-
-Graduates and alumni have a separate section and should not assume current-student procedures apply. A listed service is not necessarily open year-round; also check [current Undergraduate School notices](https://bksy.swjtu.edu.cn/) and your school's requirements.
 
 ### Undergraduate proof of enrolment
 
@@ -40,9 +56,7 @@ Academic Affairs Section contact: [028-66366252](tel:02866366252). For electroni
 
 ## Postgraduate certificates and degree-programme documents
 
-The Graduate School provides a [trusted electronic certificate guide for proof of enrolment and Chinese/English transcripts](https://gsnews.swjtu.edu.cn/info/1957/24034.htm). The page was published on 2023-04-06, while its current attachment filename says **updated 2024-11-22**. Obtain the attachment from the page instead of relying on older screenshots.
-
-The [Graduate School programme downloads](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm) include the postgraduate information-system guide and documents for master's and doctoral degree programmes. Some list dates are older than the update dates shown in titles or attachments; check both.
-
+- [Electronic proof of enrolment and transcripts in Chinese and English](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)
+- [Postgraduate system guide and programme forms](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)
 
 [Course selection](/en/docs/evaluation/course-grades/) · [Service directory](/en/docs/campus-services/service-directory/)

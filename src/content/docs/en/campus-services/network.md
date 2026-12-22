@@ -9,7 +9,7 @@ order: 25
 icon: wifi
 categories: ["Campus services"]
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://inc.swjtu.edu.cn/wlfw/xywzh.htm
 ---
 
@@ -30,12 +30,12 @@ The published network name is `SWJTU-WiFi`. Authenticate with your campus accoun
 
 The [account guide](https://inc.swjtu.edu.cn/wlfw/xywzh.htm) asks new users to preregister in the [self-service system](http://service.swjtu.edu.cn/), then bring a student card or campus card together with an identity card to a service desk for activation. Do not add `@cer` or `@wt` to the username yourself. Account top-ups are also available in the self-service system.
 
-> [!NOTE] Check the tariff year
-> The operator page labels its tariff table “Autumn 2025”. Before applying, verify current prices, contract duration and cancellation terms rather than relying on that table or social-media advertising.
+## Signing in to the VPN
+
+[VPN two-factor authentication](https://inc.swjtu.edu.cn/info/1022/3139.htm) requires your SWJTU ID password and a code sent by text message. To link or update your phone number, sign in to [一网通办](https://one.swjtu.edu.cn/) and select “账号管理” at the top right.
 
 ## Support
 
 Published telephone numbers: [028-87600223](tel:02887600223) and [028-66366561](tel:02866366561). Service desks are on the first floor of the IT office at Jiuli, the first floor of the library at Xipu, and the first floor of the Middle School Building (中学楼) at Emei. [Official locations and contacts](https://inc.swjtu.edu.cn/wlfw/xywzh.htm)
-
 
 [Campus card and WeCom](/en/docs/campus-services/campus-card/) · [Library guide](/en/docs/campus-services/library/)

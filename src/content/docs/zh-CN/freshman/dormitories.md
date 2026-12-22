@@ -11,7 +11,7 @@ categories:
   - 新生入学指南
 tags:
   - 新生
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -19,7 +19,7 @@ draft: false
 legacyPaths:
   - /zh-CN/docs/freshman/11231a/
   - /pages/11231a/
-source: https://m.thepaper.cn/newsDetail_forward_33586724
+source: https://hbb.swjtu.edu.cn/info/1018/82762.htm
 ---
 
 ## 宿舍位置
@@ -39,7 +39,7 @@ source: https://m.thepaper.cn/newsDetail_forward_33586724
 1. 前往 **2 号教学楼 1 楼**的线下购电点。
 2. 在微信中搜索“**交大购电微服务**”，绑定宿舍后充值。
 
-充值异常可保存支付记录并联系宿舍值班室或后勤服务平台。
+犀浦校区[宿舍电控系统升级](https://hbb.swjtu.edu.cn/info/1018/82762.htm)后，天佑斋 1–22 栋和鸿哲斋 2、3、8、9 号楼逐步恢复欠费断电。宿舍账户欠费时请及时充值。
 
 ## 设施报修
 

@@ -9,7 +9,7 @@ order: 22
 icon: contact_phone
 categories: []
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - 西南交通大学后勤与基建管理处
 featured: false
@@ -33,6 +33,8 @@ source: https://hbb.swjtu.edu.cn/hqfw.htm
 
 一般供餐時段為早餐 7:00–10:00、午餐 11:00–13:00、晚餐 17:00–19:00；各食堂實際開放安排以現場公告為準。
 
+[清真餐廳](https://sie.swjtu.edu.cn/info/1058/1691.htm)位於犀浦一食堂二樓與九里南風清真食堂。食堂可使用儲值後的一卡通消費。
+
 ### 犀浦校區
 
 | 食堂或餐廳 | 服務電話 |
@@ -46,7 +48,8 @@ source: https://hbb.swjtu.edu.cn/hqfw.htm
 | 犀浦學生四食堂 | [028-66362886](tel:02866362886) |
 | 犀浦學生四食堂二樓、錦馨苑餐廳 | [028-66367123](tel:02866367123) |
 
-[犀浦五食堂一樓](https://hbb.swjtu.edu.cn/info/1021/77362.htm)已於 2025 年秋季學期開學前完成開業準備。犀浦六食堂自 2026 年 9 月 7 日起試營運，一、二層開放；菜色與供餐時段以現場公告及後勤保障部微信公眾號為準。 [六食堂試營運通知](https://hbb.swjtu.edu.cn/info/1018/82172.htm)
+- [犀浦五食堂一樓](https://hbb.swjtu.edu.cn/info/1021/71072.htm)與錦華苑餐廳於 2024 年秋季學期開學時投入服務。
+- [犀浦六食堂](https://hbb.swjtu.edu.cn/info/1018/82172.htm)自 2026-09-07 起一、二樓同步試營運。各樓層均設意見簿，服務監督電話為 [028-66361616](tel:02866361616)。
 
 ### 九里校區
 

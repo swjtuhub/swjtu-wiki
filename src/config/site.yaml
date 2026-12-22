@@ -2,7 +2,7 @@ site:
   name: SWJTU Wiki
   shortName: SWJTU Wiki
   description: 西南交大校园信息。
-  url: https://swjtu-wiki-material.workspace-067036.chatgpt.site
+  url: https://wiki.swjtu.top
   socialImage: /og.png
   defaultLocale: zh-CN
   locales:

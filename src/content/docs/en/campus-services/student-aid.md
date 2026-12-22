@@ -9,7 +9,7 @@ order: 35
 icon: volunteer_activism
 categories: [Campus directory]
 tags: [Student aid, Green channel, Work-study]
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://xg.swjtu.edu.cn/StuHelp
 ---
 
@@ -22,15 +22,15 @@ If financial difficulty affects registration, fees or basic living costs, contac
 | Undergraduate | [028-66367280](tel:02866367280) | [Student Aid](https://xg.swjtu.edu.cn/StuHelp) |
 | Graduate | [028-66366858](tel:02866366858) | [Graduate Student Affairs](https://ygb.swjtu.edu.cn/) |
 
-The 2026 orientation notice asks schools to help new students in financial difficulty complete registration through the “绿色通道” (green channel). Contact the admitting school or counsellor before arrival when necessary and follow the orientation system and school instructions for documents.
+New students facing financial difficulties can contact their school to register through the [green channel (绿色通道)](https://ygb.swjtu.edu.cn/info/2331/6901.htm).
 
 ## Financial-need assessment
 
-The [2025 assessment rules](https://xg.swjtu.edu.cn/stuhelp/Home/Detail?LJw34Jmu=0d0j_M3%3D0c0hicee-iahc-e3bh-i12c-aehbde54i3gb.shtml) cover Chinese nationals who are full-time undergraduates, including preparatory and second-bachelor students, or full-time graduate students admitted under the national plan.
+The [2025 assessment rules](https://iscit.swjtu.edu.cn/info/1103/16000.htm) cover Chinese nationals who are full-time undergraduates, including preparatory and second-bachelor students, or full-time graduate students admitted under the national plan.
 
-Applicants complete the Financial Difficulty Survey in Yanghua and submit the assessment form and supporting documents to their counsellor. The school organises review and assessment. Follow the school's notice for the opening period, document format and result for the current academic year.
+Sign in to [扬华素质网](https://xg.swjtu.edu.cn/) and select “资助管理” → “家庭经济困难认定”. Enter your household finances, print the assessment form and sign the declaration by hand. Upload photos of the signed form and supporting documents, then submit for your adviser’s review.
 
-An assessment is commonly a prerequisite for some grants, priority for work-study roles or an on-campus national student loan. It does not automatically award every form of support; check each programme's eligibility, dates and documents.
+[2026–2027 assessment notice and application form](https://sme.swjtu.edu.cn/info/1055/66291.htm)
 
 ## Temporary hardship and disaster grants
 
@@ -38,17 +38,10 @@ The university's [9 July 2026 disaster-grant notice](https://em.swjtu.edu.cn/inf
 
 `办事大厅 → 学生资助 → 困难补助`
 
-Complete the form and upload the requested documents. The university reviews eligibility and the amount; the examples in the notice do not limit all possible emergencies.
+Describe your circumstances, upload supporting documents and submit the application.
 
 ## Finding other aid programmes
 
-The [Student Aid site](https://xg.swjtu.edu.cn/StuHelp) publishes notices for national scholarships and grants, national student loans, work-study, education support for military service, grassroots-employment tuition compensation and emergency grants:
-
-- Undergraduate and graduate programmes may have different offices, rules and dates.
-- Schools usually assess scholarships under the current year's rules; do not reuse an old year's quota, amount or eligibility criteria.
-- On-campus national student loans follow an academic-year notice; recheck the limit, documents and deadline.
-- University units publish work-study openings. Do not pay an individual a “deposit” or “training fee” for a position.
-- Submit family and financial documents only to a university system or a channel designated by the school, not to an unknown group-chat account.
-
+[Student Aid](https://xg.swjtu.edu.cn/StuHelp) lists national scholarships, grants, student loans, work-study positions, military service benefits and tuition reimbursement for grassroots employment.
 
 [Academic services and certificates](/en/docs/evaluation/academic-services/) · [Service directory](/en/docs/campus-services/service-directory/)

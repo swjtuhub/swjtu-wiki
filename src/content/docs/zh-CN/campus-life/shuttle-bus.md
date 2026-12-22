@@ -11,7 +11,7 @@ categories:
   - 校园生活
 tags:
   - 校车
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -68,8 +68,6 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ## 东部（国际）校区跨校区校车
 
-以下信息来自 2026 年 9 月 3 日发布的[《关于东部（国际）校区跨校区校车开通运行的通知》](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ)。
-
 ### 时刻表
 
 | 方向 | 运行日 | 预计发车 | 预计到达 |
@@ -89,12 +87,12 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ### 购票与乘车
 
-- 提前购票：微信扫码登录东部（国际）校区校园服务门户，在“校车出行”模块预约选座。单程 **6 元／人**。
+- 登录[灵栖东部](https://dbxq.swjtu.edu.cn/)，完成实名认证后在“校车出行”预约选座，单程 **6 元／人**。
 - 退票限制：预约成功后只限当日当次车；该车次发车后不予退票。
 - 现场购票：有余位时，可现场使用微信或支付宝扫码购票；不收现金。
 - 上车核验：请提前到站，主动出示当次车票二维码，并按预约座位号入座。
 
-预约二维码请从该通知原文获取。
+[微信预约二维码](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ) · [东部校区校车运行通知](https://ic.swjtu.edu.cn/info/1091/3611.htm)
 
 ### 乘车安全
 

@@ -11,14 +11,14 @@ categories:
   - 新生入學指南
 tags:
   - 新生
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
 draft: false
 legacyPaths:
   - /zh-TW/docs/freshman/11231a/
-source: https://m.thepaper.cn/newsDetail_forward_33586724
+source: https://hbb.swjtu.edu.cn/info/1018/82762.htm
 ---
 
 ## 宿舍位置
@@ -38,7 +38,7 @@ source: https://m.thepaper.cn/newsDetail_forward_33586724
 1. 前往 **2 號教學樓 1 樓**線下購電。
 2. 在微信搜尋「**交大購電微服務**」，綁定宿舍後儲值。
 
-儲值異常可保留付款記錄並聯絡宿舍值班室或校園生活服務平台。
+犀浦校區[宿舍電控系統升級](https://hbb.swjtu.edu.cn/info/1018/82762.htm)後，天佑齋 1–22 棟和鴻哲齋 2、3、8、9 號樓逐步恢復欠費斷電。宿舍帳戶欠費時請及時儲值。
 
 ## 設施報修
 

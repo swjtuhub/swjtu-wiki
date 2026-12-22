@@ -9,7 +9,7 @@ order: 25
 icon: wifi
 categories: ["キャンパスサービス"]
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://inc.swjtu.edu.cn/wlfw/xywzh.htm
 ---
 
@@ -30,12 +30,12 @@ source: https://inc.swjtu.edu.cn/wlfw/xywzh.htm
 
 [アカウント案内](https://inc.swjtu.edu.cn/wlfw/xywzh.htm)では、[セルフサービスシステム](http://service.swjtu.edu.cn/)で仮登録し、学生証またはキャンパスカードと身分証明書を持って窓口で本登録する手順を示しています。ユーザー名に `@cer` や `@wt` を自分で付けないでください。残高のチャージも同システムで行えます。
 
-> [!NOTE] 料金表の年度
-> 通信事業者ページの料金表は「2025 年秋季」と表示されています。申込時に現在の料金・契約期間・解約条件を確認し、旧料金表や SNS 広告だけで判断しないでください。
+## 学外からの VPN 接続
+
+[VPN の二要素認証](https://inc.swjtu.edu.cn/info/1022/3139.htm)には交大 ID のパスワードと SMS 認証コードが必要です。携帯電話番号を登録・変更するには[一网通办](https://one.swjtu.edu.cn/)にログインし、右上の「账号管理」を選びます。
 
 ## 問い合わせ
 
 公表電話は [028-87600223](tel:02887600223)、[028-66366561](tel:02866366561)。窓口は九里の信網処 1 階、犀浦図書館 1 階の信網処窓口、峨眉の中学楼 1 階です。[公式の場所・電話](https://inc.swjtu.edu.cn/wlfw/xywzh.htm)
-
 
 [キャンパスカードと WeCom](/ja/docs/campus-services/campus-card/) · [図書館案内](/ja/docs/campus-services/library/)

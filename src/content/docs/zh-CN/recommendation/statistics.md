@@ -11,7 +11,7 @@ categories:
   - 推免
 tags:
   - 推免
-updatedDate: 2026-09-08
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -24,6 +24,6 @@ source: https://bksy.swjtu.edu.cn/
 
 - [本科生院通知](https://bksy.swjtu.edu.cn/)
 
-- [2027 届学院推免细则](/zh-CN/docs/recommendation/major-data/)
+- [2027 届各学院推免细则与通知](/zh-CN/docs/recommendation/major-data/)
 
 - [2027 年推免竞赛目录](/zh-CN/docs/recommendation/competition-list/)

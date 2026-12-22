@@ -11,7 +11,7 @@ categories:
   - 推薦免試研究生
 tags:
   - 推薦免試研究生
-updatedDate: 2026-09-08
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -23,6 +23,6 @@ source: https://bksy.swjtu.edu.cn/
 
 - [本科生院通知](https://bksy.swjtu.edu.cn/)
 
-- [2027 屆各學院推薦免試細則](/zh-TW/docs/recommendation/major-data/)
+- [2027 屆各學院推薦免試研究生細則與公告](/zh-TW/docs/recommendation/major-data/)
 
 - [2027 年推薦免試 A 類學科競賽目錄](/zh-TW/docs/recommendation/competition-list/)

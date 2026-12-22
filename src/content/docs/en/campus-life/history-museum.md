@@ -1,6 +1,6 @@
 ---
 title: "University History Museum"
-description: "Autumn 2026 opening hours, group tours and visitor rules."
+description: "Opening hours, reservations for guided and self-guided visits, and entry requirements."
 locale: en
 slug: campus-life/history-museum
 translationKey: history-museum
@@ -9,25 +9,20 @@ order: 32
 icon: museum
 categories: ["Campus life"]
 tags: []
-updatedDate: 2026-09-12
-source: https://dag.swjtu.edu.cn/info/1211/7041.htm
+updatedDate: 2026-12-22
+source: https://dag.swjtu.edu.cn/info/1211/7311.htm
 ---
 
-## Autumn opening hours
+[Regular hours](https://dag.swjtu.edu.cn/info/1211/7041.htm) are **09:00–12:00 and 14:00–17:00**, Monday to Friday. Separate schedules apply on public holidays, during university breaks and for special events.
 
-The Archives / University History Museum notice dated 2026-07-15 says the museum reopens from **3 September 2026**:
+## Booking a visit or a guided tour
 
-| Days | Opening hours |
-| --- | --- |
-| Monday–Friday | 09:00–12:00 and 14:00–17:00 |
-| Public holidays, winter/summer vacations and special university arrangements | Follow the relevant special notice |
+[Visit reservations](https://dag.swjtu.edu.cn/info/1211/7311.htm) are available in the “扬华智办” mobile app. Book **1 working day** ahead for a self-guided visit or **3 working days** ahead for a guided tour.
 
-Source: [Summer closure and new-semester hours](https://dag.swjtu.edu.cn/info/1211/7041.htm). This newer notice changes opening days to Monday–Friday.
+1. Search for “校史博物馆预约” and select “观展预约” → “立即预约”.
+2. Enter the visiting organisation, group size, date, time slot and campus contact. Submit the request.
+3. Once approved, show your campus card or booking code at the entrance at the reserved time.
 
-## Group tours and preparation
+Food and drink, flash photography, video recording, live streaming and unauthorised guided tours are prohibited.
 
-The [regular-opening notice](https://dag.swjtu.edu.cn/info/1211/6901.htm) lists [028-66367520](tel:02866367520) for guided groups of at least 20 people. Its text is dated 2026-05-29, while the website list shows 2026-06-02. Its older opening days were superseded by the July notice. Call to confirm current tour availability, meeting point and arrangements rather than reusing the earlier fixed tour times.
-
-That notice prohibits eating, drinking, flash photography, video recording, livestreaming and unauthorised guided tours. University events may temporarily affect access; check [Archives notices](https://dag.swjtu.edu.cn/listcolumn.jsp?a1088771c=10&a1088771p=1&a1088771t=8&urltype=tree.TreeTempUrl&wbtreeid=1211) before visiting.
-
-Use the [campus maps](/en/docs/freshman/campus-map/) for navigation.
+[Visitor guidelines](https://dag.swjtu.edu.cn/info/1211/6901.htm) · [Campus maps](/en/docs/freshman/campus-map/)

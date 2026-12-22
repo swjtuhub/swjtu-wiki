@@ -9,13 +9,15 @@ order: 31
 icon: psychology
 categories: ["Campus services"]
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://xinli.swjtu.edu.cn/info/1502/48536.htm
 ---
 
-## Appointments and locations
+[Book a session on the campus network](https://xljk.swjtu.edu.cn/) · [Psychology Research and Counselling Centre](https://xinli.swjtu.edu.cn/)
 
-The [Psychology Research and Counselling Centre](https://xinli.swjtu.edu.cn/) provides a “心理咨询预约” booking link. Its [current-semester duty roster](https://xinli.swjtu.edu.cn/info/1502/48536.htm), published on 2026-09-06, lists:
+[National mental health helpline](https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm) **[12356](tel:12356)**
+
+## Appointments and locations
 
 | Campus | Appointment telephone | Published location |
 | --- | --- | --- |
@@ -23,11 +25,9 @@ The [Psychology Research and Counselling Centre](https://xinli.swjtu.edu.cn/) pr
 | Jiuli | [028-87601810](tel:02887601810) | Counselling station, ground floor of Xiangzhangzhai Building 3 (香樟斋3号楼1楼) |
 | Eastern (International) | [028-81361325](tel:02881361325) | Teaching Area C4, fifth floor, C4-0503 |
 
-Use the booking link or telephone to check availability, then attend at the confirmed campus and location. The roster does not list Emei; ask the centre which arrangements apply.
+## Session times
 
-## Current-semester arrangements
-
-The roster uses three periods: 09:00–12:00, 14:00–17:00 and 18:00–21:00.
+[Semester 1 schedule, 2026–2027](https://xinli.swjtu.edu.cn/info/1502/48536.htm) · Morning 09:00–12:00, afternoon 14:00–17:00, evening 18:00–21:00.
 
 | Campus | Monday–Friday | Saturday | Sunday |
 | --- | --- | --- | --- |
@@ -35,8 +35,6 @@ The roster uses three periods: 09:00–12:00, 14:00–17:00 and 18:00–21:00.
 | Jiuli | All three periods Mon, Tue, Wed and Fri; morning and evening Thu | No duty shown | No duty shown |
 | Eastern (International) | Morning and afternoon each weekday | No duty shown | No duty shown |
 
-Individual counsellors and available slots remain subject to the booking system. Appointment numbers are not established as 24-hour support lines; see the separate “心理援助热线” section for hotline information. Holidays, temporary changes and full sessions may affect availability.
-
-Counselling locations and hours follow the [2026–2027 first-semester counselling roster](https://xinli.swjtu.edu.cn/info/1502/48536.htm), published on 2026-09-06.
+The university hospital’s [Psychosomatic Medicine Clinic](https://hospital.swjtu.edu.cn/info/1020/7148.htm) offers initial screening, medical assessment and medication guidance for mood, sleep and psychosomatic concerns.
 
 [Campus security](/en/docs/campus-services/safety/) · [Service directory](/en/docs/campus-services/service-directory/)

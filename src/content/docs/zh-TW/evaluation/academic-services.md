@@ -1,6 +1,6 @@
 ---
 title: "教務辦事與成績證明"
-description: "大學部教務、研究生成績證明與學位課程資料的官方查找入口。"
+description: 2026—2027 學年第一學期期末考試安排、大學部緩考申請、在學證明與成績單申辦。
 locale: zh-TW
 slug: evaluation/academic-services
 translationKey: academic-services-guide
@@ -9,13 +9,31 @@ order: 25
 icon: description
 categories: ["課程與學業"]
 tags: []
-updatedDate: 2026-09-12
-source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
+updatedDate: 2026-12-22
+source: https://bksy.swjtu.edu.cn/info/1161/96221.htm
 ---
+
+## 2026—2027 學年第一學期期末考試
+
+| 考試 | 日期 | 安排 |
+| --- | --- | --- |
+| [大學部統一排考](https://bksy.swjtu.edu.cn/info/1161/96221.htm) | 2027-01-04 – 2027-01-14 | 非考試週的考試由任課教師安排 |
+| [研究生期末考試](https://gsnews.swjtu.edu.cn/info/1637/35674.htm) | 2027-01-04 – 2027-01-15 | 第 2 週開課且在 16 個教學週內完成全部學時的課程可於第 17 週隨堂考核，元旦當天不排考 |
+| [形勢與政策](https://zzxy.swjtu.edu.cn/info/1067/24961.htm) | 2026-12-21 09:00 – 2026-12-25 21:00 | 智慧樹線上考試，限時 90 分鐘，逾期未完成不安排補考 |
+| [軍事理論](https://bwc.swjtu.edu.cn/info/1013/9096.htm) | 2026-12-31 14:00–18:20 | 按教學班分場，提前 15 分鐘到場。須帶身分證及學生證，一卡通無效 |
+
+## [大學部緩考申請](https://bksy.swjtu.edu.cn/info/1161/96261.htm)
+
+須在課程開考前辦理，考後不受理補辦。登入[扬华学堂](https://yhxt.swjtu.edu.cn/)，進入「考试相关」→「期末缓考申请」→「添加缓考申请」。
+
+1. 勾選課程，填寫原因和詳情，上傳證明資料。送出後列印申請表一式兩份，附紙本證明。
+2. 依序請任課教師、輔導員、學生工作組組長及學院教學負責人簽署意見，完成線上審核。
+3. 送本科生院排課與考試辦公室審核，通過後交學院教務辦公室備查。
+4. 在揚華學堂查看審核結果。核准後仍須報名補考，緩考與補考同時舉行。
 
 ## 大學部學生：依事項找指南
 
-[教學服務線上辦事平台](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index)「學生」欄列有以下事項。先開啟對應指南核對對象、資料與申請時間，再進入申請系統。
+[教學服務線上辦事平台](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index) · [本科生院公告](https://bksy.swjtu.edu.cn/)
 
 | 需求 | 平台項目 |
 | --- | --- |
@@ -24,8 +42,6 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 | 課程衝突或考試處理 | 衝突選課、緩考申請、補考報名 |
 | 證件遺失 | 學生證補辦、火車票優惠卡補辦 |
 | 學習要求與課表 | 資訊查詢中的培養方案、課程大綱、本學期課程安排、期末考試安排 |
-
-畢業生／校友另有獨立欄目，不應預設與在校生同一流程。業務入口存在也不表示全年開放，選課與考試仍須核對[本科生院當期通知](https://bksy.swjtu.edu.cn/)及學院要求。
 
 ### 大學部在學證明
 
@@ -40,9 +56,7 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 
 ## 研究生：成績證明與學位課程資料
 
-研究生院提供[在讀證明、中英文成績單的可信電子證明指南](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)。頁面發布於 2023-04-06，目前附件名稱標註 **2024-11-22 更新**，應從該頁取得附件，不使用更早流程截圖。
-
-[研究生院「下載中心 → 培養工作」](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)另有管理資訊系統指南及碩博士培養環節資料。部分列表日期較早，但附件或標題另有更新日期，下載時須一併確認。
-
+- [在學證明、中英文成績單電子證明申辦指南](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)
+- [研究生管理資訊系統指南與培養階段表格](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)
 
 [選課資訊](/zh-TW/docs/evaluation/course-grades/) · [常用辦事入口](/zh-TW/docs/campus-services/service-directory/)

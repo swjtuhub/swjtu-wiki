@@ -9,7 +9,7 @@ order: 22
 icon: contact_phone
 categories: []
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - 西南交通大学后勤与基建管理处
 featured: false
@@ -33,6 +33,8 @@ Logistics service line: [028-66361616](tel:02866361616). It is staffed Monday–
 
 Regular meal periods are breakfast 7:00–10:00, lunch 11:00–13:00 and dinner 17:00–19:00. Check on-site notices for each dining hall's actual opening arrangements.
 
+[Halal dining](https://sie.swjtu.edu.cn/info/1058/1691.htm) is available on the second floor of Xipu Canteen 1 and at Nanfeng Halal Canteen in Jiuli. You can pay with your campus card after topping it up.
+
 ### Xipu Campus
 
 | Dining hall or restaurant | Service line |
@@ -46,7 +48,8 @@ Regular meal periods are breakfast 7:00–10:00, lunch 11:00–13:00 and dinner 
 | Xipu Student Canteen 4 | [028-66362886](tel:02866362886) |
 | Second floor of Canteen 4 / Jinxinyuan Restaurant | [028-66367123](tel:02866367123) |
 
-[The first floor of Xipu Canteen 5](https://hbb.swjtu.edu.cn/info/1021/77362.htm) completed preparations to open before the autumn 2025 semester. Xipu Canteen 6 began trial operation on 7 September 2026, with floors 1 and 2 open. Menus and serving times follow on-site notices and the Logistics Support Department's WeChat account. [Canteen 6 trial-operation notice](https://hbb.swjtu.edu.cn/info/1018/82172.htm)
+- The [ground floor of Xipu Canteen 5](https://hbb.swjtu.edu.cn/info/1021/71072.htm) and Jinhua Yuan Restaurant opened for the autumn 2024 semester.
+- [Xipu Canteen 6](https://hbb.swjtu.edu.cn/info/1018/82172.htm) began trial service on both floors on 2026-09-07. Leave feedback in the comments book on either floor or call [028-66361616](tel:02866361616).
 
 ### Jiuli Campus
 

@@ -1,6 +1,6 @@
 ---
 title: "教務手続きと成績証明"
-description: "学部の教務手続き、大学院の在学・成績証明と学位課程資料。"
+description: "2026–2027 年度第 1 学期の期末試験、学部生の追試申請、在学証明書と成績証明書の発行。"
 locale: ja
 slug: evaluation/academic-services
 translationKey: academic-services-guide
@@ -9,13 +9,31 @@ order: 25
 icon: description
 categories: ["学業案内"]
 tags: []
-updatedDate: 2026-09-12
-source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
+updatedDate: 2026-12-22
+source: https://bksy.swjtu.edu.cn/info/1161/96221.htm
 ---
+
+## 2026–2027 年度第 1 学期の期末試験
+
+| 試験 | 日程 | 実施方法 |
+| --- | --- | --- |
+| [学部の一斉試験](https://bksy.swjtu.edu.cn/info/1161/96221.htm) | 2027-01-04 – 2027-01-14 | 期間外の試験は担当教員が日程を決定 |
+| [大学院の期末試験](https://gsnews.swjtu.edu.cn/info/1637/35674.htm) | 2027-01-04 – 2027-01-15 | 第 2 週に開講し授業を 16 週以内に終えた科目は、第 17 週に授業内試験を実施する場合あり。1 月 1 日は除く |
+| [情勢と政策（形势与政策）](https://zzxy.swjtu.edu.cn/info/1067/24961.htm) | 2026-12-21 09:00 – 2026-12-25 21:00 | 智慧树で受験。制限時間 90 分。期限を過ぎると追試なし |
+| [軍事理論（军事理论）](https://bwc.swjtu.edu.cn/info/1013/9096.htm) | 2026-12-31 14:00–18:20 | クラス別に実施。身分証と学生証を持参し、開始 15 分前までに入室。一卡通は使用不可 |
+
+## [学部生の追試申請（缓考）](https://bksy.swjtu.edu.cn/info/1161/96261.htm)
+
+試験開始前に手続きを済ませてください。事後申請はできません。[扬华学堂](https://yhxt.swjtu.edu.cn/)で「考试相关」→「期末缓考申请」→「添加缓考申请」を選びます。
+
+1. 科目を選び、理由と詳細を入力し、証明書類をアップロードします。送信後、申請書を 2 部印刷し、紙の証明書類を添付します。
+2. 担当教員、輔導員、学生工作組長、学院の教学責任者の順に署名を受け、オンラインでの承認手続きを済ませます。
+3. 本科生院の時間割・試験担当窓口（排课与考试办公室）で審査を受け、承認された申請書を所属学院の教務室に提出します。
+4. 扬华学堂で結果を確認します。追試は再試験と同時に実施されるため、承認後に再試験の登録（补考报名）が必要です。
 
 ## 学部生：用件から探す
 
-[教学サービス手続きサイト](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index)の「学生」欄に下記項目があります。各案内で対象者、必要資料、申請期間を確認してから申請してください。
+[教学サービス手続きサイト](https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index) · [本科生院のお知らせ](https://bksy.swjtu.edu.cn/)
 
 | 用件 | サイト上の中国語項目 |
 | --- | --- |
@@ -24,8 +42,6 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 | 授業の重複、試験関連 | 冲突选课、缓考申请、补考报名 |
 | 証明カードの紛失 | 学生证补办、火车票优惠卡补办 |
 | 履修要件・時間割・試験 | 信息查询内の培养方案、课程大纲、本学期课程安排、期末考试安排 |
-
-卒業生・校友には別の欄があり、在学生と同じ手続きとは限りません。手続きページが掲載されていても通年受付とは限らないため、[本科生院の当期通知](https://bksy.swjtu.edu.cn/)と所属学院の条件も確認してください。
 
 ### 学部生の在学証明
 
@@ -40,9 +56,7 @@ source: https://jiaowu.swjtu.edu.cn/vatuu/WebSite?setAction=index
 
 ## 大学院生：証明と学位課程資料
 
-研究生院は[在学証明・中国語／英語成績証明の電子証明申請案内](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)を公開しています。ページ公開日は 2023-04-06、現在の添付ファイル名には **2024-11-22 更新**とあります。過去の画面画像ではなく同ページから添付を取得してください。
-
-[研究生院の「下载中心 → 培养工作」](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)には大学院管理システムの案内や修士・博士の学位課程資料もあります。一覧の日付が古くても、件名や添付に新しい更新日がある場合は両方を確認してください。
-
+- [在学証明書と中国語・英語の成績証明書の電子申請](https://gsnews.swjtu.edu.cn/info/1957/24034.htm)
+- [大学院生向けシステムの手引き・課程別の申請様式](https://gsnews.swjtu.edu.cn/xzzx/pygz.htm)
 
 [履修登録](/ja/docs/evaluation/course-grades/) · [手続き一覧](/ja/docs/campus-services/service-directory/)

@@ -9,8 +9,8 @@ order: 33
 icon: local_hospital
 categories: [Campus directory]
 tags: [Campus hospital, Emergency, Insurance]
-updatedDate: 2026-09-12
-source: https://hospital.swjtu.edu.cn/info/1013/6938.htm
+updatedDate: 2026-12-22
+source: https://hospital.swjtu.edu.cn/info/1013/7218.htm
 ---
 
 ## Choose the right contact
@@ -44,19 +44,30 @@ The [2026 vacation insurance notice](https://hospital.swjtu.edu.cn/info/1013/687
 
 Manual claims are received at the Jiuli hospital's third-floor insurance office on Monday and Tuesday, and at the Xipu hospital's second-floor insurance office on Wednesday and Thursday, 08:30–11:30 and 14:00–17:00. Payments go to the student's own bank card linked to their student number, so maintain that card on the university finance site. Check the [student insurance notices](https://hospital.swjtu.edu.cn/ylbx/xsyb.htm) again before applying.
 
+
 ## 2027 enrolment and payment
 
-The [2027 student insurance notice](https://hospital.swjtu.edu.cn/info/1013/6938.htm), published on 8 September 2026, applies to full-time undergraduate and graduate students:
+University collection ended on 2026-11-30. If you have not paid, pay directly by **2027-01-28**. [Payment notice and registration QR code](https://hospital.swjtu.edu.cn/info/1013/7218.htm)
 
-| Item | Current notice |
+| Students | Coverage period |
 | --- | --- |
-| Premium options | Basic insurance: CNY 400 per person/year; basic plus serious-illness mutual supplement: CNY 448 per person/year; choose one |
-| University payment deadline | 2026-09-30; use the same payment route as tuition |
-| 2026 entrants insured as Chengdu university students for the first time | Coverage from 2026-09-01 through 2027-12-31 |
-| Continuing students, including extended enrolment | Coverage from 2027-01-01 through 2027-12-31 |
+| 2026 entrants joining Chengdu’s university student scheme for the first time | 2026-09-01 – 2027-12-31 |
+| Continuing students, including those with extended enrolment | 2027-01-01 – 2027-12-31 |
 
-2026 entrants choosing university-arranged enrolment must suspend their previous household-registration or student-location coverage by **2026-09-20**, unless they continue to receive government-funded coverage there. Hong Kong, Macao and Taiwan students should take the identification copies listed in the notice to the campus hospital insurance office. Late or interrupted enrolment may create a waiting period of at least three months; the current policy and university review control.
+### Paying via WeChat
 
-Insurance premiums are set by year; the 2027 amount applies only to the corresponding insurance year.
+1. Open the “成都税务” official account and select “我要办事” → “社保缴费” → “成都农商银行”.
+2. Enter your details and select 2027. Choose “成都市金牛区税务局” as the tax office. Students at Eastern (International) Campus should select “成都东部新区管理委员会税务局”.
+3. Check that “成都普通大学生” appears below the payment option. Basic coverage costs **CNY 400** per year. The total with supplementary serious illness coverage is **CNY 448**.
+
+If you see “未查询到登记信息”, register using the QR code in the notice and try again after two working days. Students at Eastern (International) Campus should contact their campus to register.
+
+For proof of payment, sign in to the “电子税务局” app. On the home screen, select “点击进入社保费” → “证明开具”. Choose **202701–202712** and the same tax office you used for payment.
+
+### Enrolment
+
+New students enrolling through SWJTU must first suspend coverage at their previous place of residence or study. Students receiving a government premium subsidy should enrol where the subsidy is provided. Students from Hong Kong, Macao and Taiwan should bring copies of their ID, residence permit and travel permit to the university hospital insurance office.
+
+Late enrolment or a gap in coverage carries a three-month waiting period, plus one month for each additional year without coverage.
 
 [Counselling appointments](/en/docs/campus-services/counseling/) · [Service directory](/en/docs/campus-services/service-directory/)

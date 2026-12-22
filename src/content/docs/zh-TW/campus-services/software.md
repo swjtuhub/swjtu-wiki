@@ -9,7 +9,7 @@ order: 29
 icon: computer
 categories: ["校園服務"]
 tags: []
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 source: https://inc.swjtu.edu.cn/zbrj.htm
 ---
 
@@ -24,13 +24,12 @@ source: https://inc.swjtu.edu.cn/zbrj.htm
 | Navicat | [Navicat 指南](https://inc.swjtu.edu.cn/info/1052/1957.htm)，文內有教育授權申請連結 | 2019-04-16 |
 | 微步個人端點防護 | [個人端點指南](https://inc.swjtu.edu.cn/info/1052/4679.htm)，適用 Windows、Mac 個人電腦 | 2025-05-28 |
 
-## 安裝前核對
+## 校外下載與教育授權
 
-1. 依課程要求確認名稱與版本，再核對官方入口的可用版本和系統需求。
-2. 閱讀目前授權範圍、帳號要求及有效期限。目錄仍有連結，不代表舊公告的期限、版本或優惠目前仍有效。
-3. 下載與啟用依官方平台說明。Windows／Office 下載入口不直接代表 Microsoft 365 雲端服務權益；個人端點防護與伺服器 EDR 也是不同產品。
-4. 教育授權若要求學校信箱，可先看[交大信箱指南](/zh-TW/docs/campus-services/email/)。
+校外可透過 MathWorks 的西南交通大學專區取得 [MATLAB / Simulink](https://ww2.mathworks.cn/academia/tah-portal/southwest-jiaotong-university-31597181.html)，選擇學校授權登入。
 
-安裝、啟用問題可洽犀浦 [028-66366561](tel:02866366561)、九里 [028-87600223](tel:02887600223)，電話見上述目錄。
+在校生可用[交大信箱](/zh-TW/docs/campus-services/email/)申請 [Navicat](https://www.navicat.com.cn/sponsorship/education/student?uni=swjtu) 學生授權。每名符合資格的學生限申請一次，免費使用一年，限非商業用途，不得轉售。
+
+安裝、啟用問題可洽犀浦 [028-66366561](tel:02866366561)、九里 [028-87600223](tel:02887600223)。
 
 [校園網路](/zh-TW/docs/campus-services/network/) · [圖書館資源](/zh-TW/docs/campus-services/library/)

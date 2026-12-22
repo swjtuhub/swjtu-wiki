@@ -11,14 +11,14 @@ categories:
   - 新入生ガイド
 tags:
   - 新入生
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
 draft: false
 legacyPaths:
   - /ja/docs/freshman/11231a/
-source: https://m.thepaper.cn/newsDetail_forward_33586724
+source: https://hbb.swjtu.edu.cn/info/1018/82762.htm
 ---
 
 ## 学生寮
@@ -38,7 +38,7 @@ source: https://m.thepaper.cn/newsDetail_forward_33586724
 1. **第 2 教学楼 1 階**の窓口で購入する。
 2. WeChat で「**交大购电微服务**」を検索し、部屋を登録してチャージする。
 
-チャージに問題がある場合は決済記録を保存し、寮の受付またはキャンパス生活サービス窓口に連絡してください。
+犀浦キャンパスの[電力管理システムの更新](https://hbb.swjtu.edu.cn/info/1018/82762.htm)後、天佑斎 1～22 棟と鴻哲斎 2・3・8・9 号棟で、料金未納時の自動送電停止が順次再開されます。未払いがある場合は早めにチャージしてください。
 
 ## 設備修理
 

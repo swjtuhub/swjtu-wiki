@@ -11,14 +11,14 @@ categories:
   - "新生入學指南"
 tags:
   - "新生"
-updatedDate: 2026-09-08
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
 draft: false
 legacyPaths:
   - /zh-TW/docs/freshman/1bcdf2/
-source: "https://civil.swjtu.edu.cn/info/1055/71692.htm"
+source: https://ygb.swjtu.edu.cn/info/2331/6901.htm
 ---
 
 學校迎新通知明確：黨團組織關係、學生檔案和戶口遷移在正式入學後集中辦理。 [迎新通知原文](https://ygb.swjtu.edu.cn/info/2331/6901.htm)
@@ -27,5 +27,5 @@ source: "https://civil.swjtu.edu.cn/info/1055/71692.htm"
 
 | 學院 | 通知 |
 | --- | --- |
-| 土木工程學院 | [2026 級新生黨員組織關係轉接](https://civil.swjtu.edu.cn/info/1055/71692.htm) |
+| 電氣工程學院 | [2026 級新生黨員組織關係轉入](https://dqxy.swjtu.edu.cn/info/2946/233579.htm) |
 | 智慧城市與交通學院 | [2026 級新生團組織關係轉接](https://iscit.swjtu.edu.cn/info/1103/15050.htm) |

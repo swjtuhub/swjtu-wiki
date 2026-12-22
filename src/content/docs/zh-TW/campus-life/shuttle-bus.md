@@ -11,7 +11,7 @@ categories:
   - 校園生活
 tags:
   - 校車
-updatedDate: 2026-09-12
+updatedDate: 2026-12-22
 contributors:
   - SWJTUHub
 featured: false
@@ -67,8 +67,6 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ## 東部（國際）校區跨校區校車
 
-以下資料來自 2026 年 9 月 3 日發布的[《關於東部（國際）校區跨校區校車開通運行的通知》](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ)。
-
 ### 時刻表
 
 | 方向 | 運行日 | 預計發車 | 預計抵達 |
@@ -88,12 +86,12 @@ source: https://hbb.swjtu.edu.cn/tzgg/tzgg.htm
 
 ### 購票與乘車
 
-- 提前購票：以微信掃碼登入東部（國際）校區校園服務入口，在「校車出行」模組預約選位。單程 **6 元／人**。
+- 登入[灵栖东部](https://dbxq.swjtu.edu.cn/)，完成實名認證後在「校车出行」預約選位，單程 **6 元／人**。
 - 退票限制：預約成功後僅限當日當班使用；該班次發車後不予退票。
 - 現場購票：尚有空位時，可現場使用微信或支付寶掃碼購票；不收現金。
 - 上車核驗：請提前到站，主動出示當班車票二維碼，並按預約座位號入座。
 
-預約二維碼請從該通知原文取得。
+[微信預約二維碼](https://mp.weixin.qq.com/s/K3dCyVLOyxHbXOK22qM_oQ) · [東部校區校車運行通知](https://ic.swjtu.edu.cn/info/1091/3611.htm)
 
 ### 乘車安全
 
